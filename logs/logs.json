@@ -1,0 +1,1144 @@
+{"level":"silly","message":"[server:settings/database:configure] started","timestamp":"2025-03-05T15:23:53.975Z"}
+{"url":"mongodb+srv://akkisaini492:9050555127@cluster0.1okcvoz.mongodb.net/test","database":"Result","level":"info","message":"[server:settings/database:configure] connecting to","timestamp":"2025-03-05T15:23:53.975Z"}
+{"level":"silly","message":"[server:settings/express/configure] started","timestamp":"2025-03-05T15:23:53.996Z"}
+{"took":0.001,"level":"silly","message":"[server:settings/express/configure] took: 0.001 second(s)","timestamp":"2025-03-05T15:23:53.997Z"}
+{"level":"silly","message":"[server:settings:routes:configure] started","timestamp":"2025-03-05T15:23:54.253Z"}
+{"took":0,"level":"silly","message":"[server:settings:routes:configure] took: 0 second(s)","timestamp":"2025-03-05T15:23:54.253Z"}
+{"level":"silly","message":"[server:app:boot] started","timestamp":"2025-03-05T15:23:54.253Z"}
+{"level":"info","message":"[server:app:boot] environment:  undefined","timestamp":"2025-03-05T15:23:54.253Z"}
+{"level":"info","message":"[server:app:boot] starting server ...","timestamp":"2025-03-05T15:23:54.254Z"}
+{"took":0.003,"level":"silly","message":"[server:app:boot] took: 0.003 second(s)","timestamp":"2025-03-05T15:23:54.256Z"}
+{"level":"info","message":"[server:settings/database:configure] DB Connected","timestamp":"2025-03-05T15:23:57.434Z"}
+{"level":"silly","message":"[permit:context:builder:api/dashboard/get] started","timestamp":"2025-03-05T15:24:37.623Z"}
+{"level":"silly","message":"[permit:context:builder:services/dashboard/get] started","timestamp":"2025-03-05T15:24:37.624Z"}
+{"took":0.227,"level":"silly","message":"[permit:context:builder:services/dashboard/get] took: 0.227 second(s)","timestamp":"2025-03-05T15:24:37.852Z"}
+{"took":0.229,"level":"silly","message":"[permit:context:builder:api/dashboard/get] took: 0.229 second(s)","timestamp":"2025-03-05T15:24:37.852Z"}
+{"level":"info","message":"[server:settings/database:configure] Again going to connect DB","timestamp":"2025-03-05T18:04:33.416Z"}
+{"url":"mongodb+srv://akkisaini492:9050555127@cluster0.1okcvoz.mongodb.net/test","database":"Result","level":"info","message":"[server:settings/database:configure] connecting to","timestamp":"2025-03-05T18:04:33.424Z"}
+{"level":"info","message":"[server:settings/database:configure] DB Connected","timestamp":"2025-03-05T18:04:35.104Z"}
+{"level":"info","message":"[server:settings/database:configure] Again going to connect DB","timestamp":"2025-03-05T18:04:43.712Z"}
+{"url":"mongodb+srv://akkisaini492:9050555127@cluster0.1okcvoz.mongodb.net/test","database":"Result","level":"info","message":"[server:settings/database:configure] connecting to","timestamp":"2025-03-05T18:04:43.713Z"}
+{"level":"info","message":"[server:settings/database:configure] DB Connected","timestamp":"2025-03-05T18:04:44.671Z"}
+{"level":"silly","message":"[server:settings/database:configure] started","timestamp":"2025-03-05T18:32:11.534Z"}
+{"url":"mongodb+srv://akkisaini492:9050555127@cluster0.1okcvoz.mongodb.net/test","database":"Result","level":"info","message":"[server:settings/database:configure] connecting to","timestamp":"2025-03-05T18:32:11.534Z"}
+{"level":"silly","message":"[server:settings/express/configure] started","timestamp":"2025-03-05T18:32:11.557Z"}
+{"took":0,"level":"silly","message":"[server:settings/express/configure] took: 0 second(s)","timestamp":"2025-03-05T18:32:11.557Z"}
+{"level":"silly","message":"[server:settings:routes:configure] started","timestamp":"2025-03-05T18:32:11.642Z"}
+{"took":0.001,"level":"silly","message":"[server:settings:routes:configure] took: 0.001 second(s)","timestamp":"2025-03-05T18:32:11.643Z"}
+{"level":"silly","message":"[server:app:boot] started","timestamp":"2025-03-05T18:32:11.643Z"}
+{"level":"info","message":"[server:app:boot] environment:  undefined","timestamp":"2025-03-05T18:32:11.643Z"}
+{"level":"info","message":"[server:app:boot] starting server ...","timestamp":"2025-03-05T18:32:11.643Z"}
+{"took":0.002,"level":"silly","message":"[server:app:boot] took: 0.002 second(s)","timestamp":"2025-03-05T18:32:11.645Z"}
+{"level":"info","message":"[server:settings/database:configure] DB Connected","timestamp":"2025-03-05T18:32:13.114Z"}
+{"level":"silly","message":"[permit:context:builder:api/dashboard/get] started","timestamp":"2025-03-05T18:32:27.579Z"}
+{"level":"silly","message":"[permit:context:builder:services/dashboard/get] started","timestamp":"2025-03-05T18:32:27.579Z"}
+{"took":0.207,"level":"silly","message":"[permit:context:builder:services/dashboard/get] took: 0.207 second(s)","timestamp":"2025-03-05T18:32:27.786Z"}
+{"took":0.208,"level":"silly","message":"[permit:context:builder:api/dashboard/get] took: 0.208 second(s)","timestamp":"2025-03-05T18:32:27.787Z"}
+{"level":"silly","message":"[server:settings/database:configure] started","timestamp":"2025-03-05T18:46:18.361Z"}
+{"url":"mongodb+srv://akkisaini492:9050555127@cluster0.1okcvoz.mongodb.net/test","database":"Result","level":"info","message":"[server:settings/database:configure] connecting to","timestamp":"2025-03-05T18:46:18.362Z"}
+{"level":"silly","message":"[server:settings/express/configure] started","timestamp":"2025-03-05T18:46:18.383Z"}
+{"took":0.001,"level":"silly","message":"[server:settings/express/configure] took: 0.001 second(s)","timestamp":"2025-03-05T18:46:18.384Z"}
+{"level":"silly","message":"[server:settings:routes:configure] started","timestamp":"2025-03-05T18:46:18.473Z"}
+{"took":0,"level":"silly","message":"[server:settings:routes:configure] took: 0 second(s)","timestamp":"2025-03-05T18:46:18.473Z"}
+{"level":"silly","message":"[server:app:boot] started","timestamp":"2025-03-05T18:46:18.473Z"}
+{"level":"info","message":"[server:app:boot] environment:  undefined","timestamp":"2025-03-05T18:46:18.473Z"}
+{"level":"info","message":"[server:app:boot] starting server ...","timestamp":"2025-03-05T18:46:18.473Z"}
+{"took":0.002,"level":"silly","message":"[server:app:boot] took: 0.002 second(s)","timestamp":"2025-03-05T18:46:18.475Z"}
+{"level":"info","message":"[server:settings/database:configure] DB Connected","timestamp":"2025-03-05T18:46:19.782Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T18:46:39.266Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:fgdf] started","timestamp":"2025-03-05T18:46:39.267Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:fgdf] took: 0 second(s)","timestamp":"2025-03-05T18:46:39.267Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T18:50:17.737Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDA1NjJ9.uHVYsMPU2PYw0oJ0TiRJYSTPiSPsllAyVWLHx4t3dFk] started","timestamp":"2025-03-05T18:50:17.737Z"}
+{"took":0.002,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDA1NjJ9.uHVYsMPU2PYw0oJ0TiRJYSTPiSPsllAyVWLHx4t3dFk] took: 0.002 second(s)","timestamp":"2025-03-05T18:50:17.739Z"}
+{"took":0.107,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.107 second(s)","timestamp":"2025-03-05T18:50:17.844Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T18:50:17.844Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T18:50:17.844Z"}
+{"took":0.106,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.106 second(s)","timestamp":"2025-03-05T18:50:17.950Z"}
+{"took":0.106,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.106 second(s)","timestamp":"2025-03-05T18:50:17.950Z"}
+{"level":"silly","message":"[server:settings/database:configure] started","timestamp":"2025-03-05T18:53:18.157Z"}
+{"url":"mongodb+srv://akkisaini492:9050555127@cluster0.1okcvoz.mongodb.net/test","database":"Result","level":"info","message":"[server:settings/database:configure] connecting to","timestamp":"2025-03-05T18:53:18.158Z"}
+{"level":"silly","message":"[server:settings/express/configure] started","timestamp":"2025-03-05T18:53:18.178Z"}
+{"took":0.001,"level":"silly","message":"[server:settings/express/configure] took: 0.001 second(s)","timestamp":"2025-03-05T18:53:18.179Z"}
+{"level":"silly","message":"[server:settings:routes:configure] started","timestamp":"2025-03-05T18:53:18.261Z"}
+{"took":0.001,"level":"silly","message":"[server:settings:routes:configure] took: 0.001 second(s)","timestamp":"2025-03-05T18:53:18.262Z"}
+{"level":"silly","message":"[server:app:boot] started","timestamp":"2025-03-05T18:53:18.262Z"}
+{"level":"info","message":"[server:app:boot] environment:  undefined","timestamp":"2025-03-05T18:53:18.262Z"}
+{"level":"info","message":"[server:app:boot] starting server ...","timestamp":"2025-03-05T18:53:18.262Z"}
+{"took":0.002,"level":"silly","message":"[server:app:boot] took: 0.002 second(s)","timestamp":"2025-03-05T18:53:18.264Z"}
+{"level":"info","message":"[server:settings/database:configure] DB Connected","timestamp":"2025-03-05T18:53:19.607Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T18:53:26.481Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDA1NjJ9.uHVYsMPU2PYw0oJ0TiRJYSTPiSPsllAyVWLHx4t3dFk] started","timestamp":"2025-03-05T18:53:26.481Z"}
+{"took":0.001,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDA1NjJ9.uHVYsMPU2PYw0oJ0TiRJYSTPiSPsllAyVWLHx4t3dFk] took: 0.001 second(s)","timestamp":"2025-03-05T18:53:26.482Z"}
+{"took":0.099,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.099 second(s)","timestamp":"2025-03-05T18:53:26.580Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T18:53:26.580Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T18:53:26.580Z"}
+{"took":0.105,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.105 second(s)","timestamp":"2025-03-05T18:53:26.685Z"}
+{"took":0.105,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.105 second(s)","timestamp":"2025-03-05T18:53:26.685Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T18:53:41.427Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDA1NjJ9.uHVYsMPU2PYw0oJ0TiRJYSTPiSPsllAyVWLHx4t3dFk] started","timestamp":"2025-03-05T18:53:41.427Z"}
+{"took":0.001,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDA1NjJ9.uHVYsMPU2PYw0oJ0TiRJYSTPiSPsllAyVWLHx4t3dFk] took: 0.001 second(s)","timestamp":"2025-03-05T18:53:41.428Z"}
+{"took":0.093,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.093 second(s)","timestamp":"2025-03-05T18:53:41.520Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T18:53:41.521Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T18:53:41.521Z"}
+{"took":0.104,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.104 second(s)","timestamp":"2025-03-05T18:53:41.625Z"}
+{"took":0.104,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.104 second(s)","timestamp":"2025-03-05T18:53:41.625Z"}
+{"level":"silly","message":"[server:settings/database:configure] started","timestamp":"2025-03-05T18:56:22.934Z"}
+{"url":"mongodb+srv://akkisaini492:9050555127@cluster0.1okcvoz.mongodb.net/test","database":"Result","level":"info","message":"[server:settings/database:configure] connecting to","timestamp":"2025-03-05T18:56:22.934Z"}
+{"level":"silly","message":"[server:settings/express/configure] started","timestamp":"2025-03-05T18:56:22.956Z"}
+{"took":0,"level":"silly","message":"[server:settings/express/configure] took: 0 second(s)","timestamp":"2025-03-05T18:56:22.956Z"}
+{"level":"silly","message":"[server:settings:routes:configure] started","timestamp":"2025-03-05T18:56:23.039Z"}
+{"took":0.001,"level":"silly","message":"[server:settings:routes:configure] took: 0.001 second(s)","timestamp":"2025-03-05T18:56:23.040Z"}
+{"level":"silly","message":"[server:app:boot] started","timestamp":"2025-03-05T18:56:23.040Z"}
+{"level":"info","message":"[server:app:boot] environment:  undefined","timestamp":"2025-03-05T18:56:23.040Z"}
+{"level":"info","message":"[server:app:boot] starting server ...","timestamp":"2025-03-05T18:56:23.040Z"}
+{"took":0.002,"level":"silly","message":"[server:app:boot] took: 0.002 second(s)","timestamp":"2025-03-05T18:56:23.042Z"}
+{"level":"info","message":"[server:settings/database:configure] DB Connected","timestamp":"2025-03-05T18:56:24.225Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T18:56:26.034Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDA1NjJ9.uHVYsMPU2PYw0oJ0TiRJYSTPiSPsllAyVWLHx4t3dFk] started","timestamp":"2025-03-05T18:56:26.034Z"}
+{"took":0.002,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDA1NjJ9.uHVYsMPU2PYw0oJ0TiRJYSTPiSPsllAyVWLHx4t3dFk] took: 0.002 second(s)","timestamp":"2025-03-05T18:56:26.036Z"}
+{"took":0.121,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.121 second(s)","timestamp":"2025-03-05T18:56:26.155Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T18:56:26.155Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T18:56:26.155Z"}
+{"took":0.098,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.098 second(s)","timestamp":"2025-03-05T18:56:26.253Z"}
+{"took":0.098,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.098 second(s)","timestamp":"2025-03-05T18:56:26.253Z"}
+{"level":"silly","message":"[server:settings/database:configure] started","timestamp":"2025-03-05T18:58:08.351Z"}
+{"url":"mongodb+srv://akkisaini492:9050555127@cluster0.1okcvoz.mongodb.net/test","database":"Result","level":"info","message":"[server:settings/database:configure] connecting to","timestamp":"2025-03-05T18:58:08.351Z"}
+{"level":"silly","message":"[server:settings/express/configure] started","timestamp":"2025-03-05T18:58:08.367Z"}
+{"took":0.001,"level":"silly","message":"[server:settings/express/configure] took: 0.001 second(s)","timestamp":"2025-03-05T18:58:08.368Z"}
+{"level":"silly","message":"[server:settings:routes:configure] started","timestamp":"2025-03-05T18:58:08.418Z"}
+{"took":0.001,"level":"silly","message":"[server:settings:routes:configure] took: 0.001 second(s)","timestamp":"2025-03-05T18:58:08.419Z"}
+{"level":"silly","message":"[server:app:boot] started","timestamp":"2025-03-05T18:58:08.419Z"}
+{"level":"info","message":"[server:app:boot] environment:  undefined","timestamp":"2025-03-05T18:58:08.419Z"}
+{"level":"info","message":"[server:app:boot] starting server ...","timestamp":"2025-03-05T18:58:08.419Z"}
+{"took":0.002,"level":"silly","message":"[server:app:boot] took: 0.002 second(s)","timestamp":"2025-03-05T18:58:08.421Z"}
+{"level":"info","message":"[server:settings/database:configure] DB Connected","timestamp":"2025-03-05T18:58:09.848Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T18:58:40.947Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDA1NjJ9.uHVYsMPU2PYw0oJ0TiRJYSTPiSPsllAyVWLHx4t3dFk] started","timestamp":"2025-03-05T18:58:40.947Z"}
+{"took":0.002,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDA1NjJ9.uHVYsMPU2PYw0oJ0TiRJYSTPiSPsllAyVWLHx4t3dFk] took: 0.002 second(s)","timestamp":"2025-03-05T18:58:40.949Z"}
+{"took":0.107,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.107 second(s)","timestamp":"2025-03-05T18:58:41.054Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T18:58:41.054Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T18:58:41.055Z"}
+{"took":0.096,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.096 second(s)","timestamp":"2025-03-05T18:58:41.151Z"}
+{"took":0.097,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.097 second(s)","timestamp":"2025-03-05T18:58:41.151Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T18:58:51.176Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDA1NjJ9.uHVYsMPU2PYw0oJ0TiRJYSTPiSPsllAyVWLHx4t3dFk] started","timestamp":"2025-03-05T18:58:51.176Z"}
+{"took":0.001,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDA1NjJ9.uHVYsMPU2PYw0oJ0TiRJYSTPiSPsllAyVWLHx4t3dFk] took: 0.001 second(s)","timestamp":"2025-03-05T18:58:51.177Z"}
+{"took":0.107,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.107 second(s)","timestamp":"2025-03-05T18:58:51.283Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T18:58:51.283Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T18:58:51.283Z"}
+{"took":0.09,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.09 second(s)","timestamp":"2025-03-05T18:58:51.374Z"}
+{"took":0.091,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.091 second(s)","timestamp":"2025-03-05T18:58:51.374Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T19:34:30.262Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T19:34:30.263Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T19:34:30.263Z"}
+{"took":0.102,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.102 second(s)","timestamp":"2025-03-05T19:34:30.364Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T19:34:30.364Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T19:34:30.364Z"}
+{"took":0.11,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.11 second(s)","timestamp":"2025-03-05T19:34:30.474Z"}
+{"took":0.11,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.11 second(s)","timestamp":"2025-03-05T19:34:30.474Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T19:38:29.478Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T19:38:29.478Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T19:38:29.478Z"}
+{"took":0.124,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.124 second(s)","timestamp":"2025-03-05T19:38:29.602Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T19:38:29.602Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T19:38:29.602Z"}
+{"took":0.104,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.104 second(s)","timestamp":"2025-03-05T19:38:29.706Z"}
+{"took":0.104,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.104 second(s)","timestamp":"2025-03-05T19:38:29.706Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T19:38:45.383Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T19:38:45.384Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T19:38:45.384Z"}
+{"took":0.114,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.114 second(s)","timestamp":"2025-03-05T19:38:45.497Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T19:38:45.497Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T19:38:45.497Z"}
+{"took":0.103,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.103 second(s)","timestamp":"2025-03-05T19:38:45.600Z"}
+{"took":0.104,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.104 second(s)","timestamp":"2025-03-05T19:38:45.601Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T19:38:50.177Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T19:38:50.177Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T19:38:50.177Z"}
+{"took":0.11,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.11 second(s)","timestamp":"2025-03-05T19:38:50.287Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T19:38:50.287Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T19:38:50.287Z"}
+{"took":0.098,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.098 second(s)","timestamp":"2025-03-05T19:38:50.385Z"}
+{"took":0.098,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.098 second(s)","timestamp":"2025-03-05T19:38:50.385Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T19:39:54.005Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T19:39:54.005Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T19:39:54.005Z"}
+{"took":0.091,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.091 second(s)","timestamp":"2025-03-05T19:39:54.096Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T19:39:54.096Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T19:39:54.096Z"}
+{"took":0.104,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.104 second(s)","timestamp":"2025-03-05T19:39:54.200Z"}
+{"took":0.104,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.104 second(s)","timestamp":"2025-03-05T19:39:54.200Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T19:40:26.717Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T19:40:26.717Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T19:40:26.717Z"}
+{"took":0.098,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.098 second(s)","timestamp":"2025-03-05T19:40:26.815Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T19:40:26.815Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T19:40:26.815Z"}
+{"took":0.101,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.101 second(s)","timestamp":"2025-03-05T19:40:26.917Z"}
+{"took":0.102,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.102 second(s)","timestamp":"2025-03-05T19:40:26.917Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T19:40:28.992Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T19:40:28.992Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T19:40:28.992Z"}
+{"took":0.093,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.093 second(s)","timestamp":"2025-03-05T19:40:29.085Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T19:40:29.085Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T19:40:29.085Z"}
+{"took":0.097,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.097 second(s)","timestamp":"2025-03-05T19:40:29.182Z"}
+{"took":0.097,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.097 second(s)","timestamp":"2025-03-05T19:40:29.182Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T19:40:42.801Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T19:40:42.801Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T19:40:42.801Z"}
+{"took":0.095,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.095 second(s)","timestamp":"2025-03-05T19:40:42.896Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T19:40:42.896Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T19:40:42.896Z"}
+{"took":0.101,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.101 second(s)","timestamp":"2025-03-05T19:40:42.997Z"}
+{"took":0.101,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.101 second(s)","timestamp":"2025-03-05T19:40:42.997Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T19:41:19.831Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T19:41:19.831Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T19:41:19.831Z"}
+{"took":0.12,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.12 second(s)","timestamp":"2025-03-05T19:41:19.952Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T19:41:19.952Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T19:41:19.952Z"}
+{"took":0.129,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.129 second(s)","timestamp":"2025-03-05T19:41:20.081Z"}
+{"took":0.129,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.129 second(s)","timestamp":"2025-03-05T19:41:20.081Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T19:42:30.708Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T19:42:30.708Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T19:42:30.708Z"}
+{"took":0.091,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.091 second(s)","timestamp":"2025-03-05T19:42:30.799Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T19:42:30.799Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T19:42:30.799Z"}
+{"took":0.106,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.106 second(s)","timestamp":"2025-03-05T19:42:30.905Z"}
+{"took":0.106,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.106 second(s)","timestamp":"2025-03-05T19:42:30.905Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T19:43:34.599Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T19:43:34.600Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T19:43:34.600Z"}
+{"took":0.092,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.092 second(s)","timestamp":"2025-03-05T19:43:34.691Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T19:43:34.691Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T19:43:34.691Z"}
+{"took":0.093,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.093 second(s)","timestamp":"2025-03-05T19:43:34.784Z"}
+{"took":0.093,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.093 second(s)","timestamp":"2025-03-05T19:43:34.784Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T19:43:36.440Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T19:43:36.440Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T19:43:36.440Z"}
+{"took":0.094,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.094 second(s)","timestamp":"2025-03-05T19:43:36.534Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T19:43:36.534Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T19:43:36.534Z"}
+{"took":0.112,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.112 second(s)","timestamp":"2025-03-05T19:43:36.646Z"}
+{"took":0.112,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.112 second(s)","timestamp":"2025-03-05T19:43:36.646Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T19:43:51.685Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T19:43:51.685Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T19:43:51.685Z"}
+{"took":0.1,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.1 second(s)","timestamp":"2025-03-05T19:43:51.785Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T19:43:51.785Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T19:43:51.785Z"}
+{"took":0.096,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.096 second(s)","timestamp":"2025-03-05T19:43:51.881Z"}
+{"took":0.097,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.097 second(s)","timestamp":"2025-03-05T19:43:51.882Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T19:43:57.969Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T19:43:57.969Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T19:43:57.969Z"}
+{"took":0.086,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.086 second(s)","timestamp":"2025-03-05T19:43:58.055Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T19:43:58.055Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T19:43:58.055Z"}
+{"took":0.094,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.094 second(s)","timestamp":"2025-03-05T19:43:58.149Z"}
+{"took":0.094,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.094 second(s)","timestamp":"2025-03-05T19:43:58.149Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T19:44:22.714Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T19:44:22.714Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T19:44:22.714Z"}
+{"took":0.093,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.093 second(s)","timestamp":"2025-03-05T19:44:22.807Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T19:44:22.807Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T19:44:22.807Z"}
+{"took":0.091,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.091 second(s)","timestamp":"2025-03-05T19:44:22.898Z"}
+{"took":0.091,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.091 second(s)","timestamp":"2025-03-05T19:44:22.898Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T19:46:43.706Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T19:46:43.706Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T19:46:43.706Z"}
+{"took":0.089,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.089 second(s)","timestamp":"2025-03-05T19:46:43.795Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T19:46:43.795Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T19:46:43.795Z"}
+{"took":0.092,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.092 second(s)","timestamp":"2025-03-05T19:46:43.887Z"}
+{"took":0.092,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.092 second(s)","timestamp":"2025-03-05T19:46:43.887Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T19:46:51.040Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T19:46:51.040Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T19:46:51.040Z"}
+{"took":0.1,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.1 second(s)","timestamp":"2025-03-05T19:46:51.140Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T19:46:51.140Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T19:46:51.140Z"}
+{"took":0.101,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.101 second(s)","timestamp":"2025-03-05T19:46:51.241Z"}
+{"took":0.101,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.101 second(s)","timestamp":"2025-03-05T19:46:51.241Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T19:46:52.432Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T19:46:52.432Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T19:46:52.432Z"}
+{"took":0.091,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.091 second(s)","timestamp":"2025-03-05T19:46:52.523Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T19:46:52.524Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T19:46:52.524Z"}
+{"took":0.087,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.087 second(s)","timestamp":"2025-03-05T19:46:52.611Z"}
+{"took":0.088,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.088 second(s)","timestamp":"2025-03-05T19:46:52.612Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T19:47:40.183Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T19:47:40.183Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T19:47:40.184Z"}
+{"took":0.092,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.092 second(s)","timestamp":"2025-03-05T19:47:40.275Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T19:47:40.275Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T19:47:40.275Z"}
+{"took":0.105,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.105 second(s)","timestamp":"2025-03-05T19:47:40.380Z"}
+{"took":0.105,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.105 second(s)","timestamp":"2025-03-05T19:47:40.380Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T19:50:44.991Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T19:50:44.991Z"}
+{"took":0.001,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0.001 second(s)","timestamp":"2025-03-05T19:50:44.992Z"}
+{"took":0.106,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.106 second(s)","timestamp":"2025-03-05T19:50:45.097Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T19:50:45.097Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T19:50:45.098Z"}
+{"took":0.104,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.104 second(s)","timestamp":"2025-03-05T19:50:45.201Z"}
+{"took":0.104,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.104 second(s)","timestamp":"2025-03-05T19:50:45.201Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T19:51:05.789Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T19:51:05.789Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T19:51:05.789Z"}
+{"took":0.09,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.09 second(s)","timestamp":"2025-03-05T19:51:05.879Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T19:51:05.879Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T19:51:05.879Z"}
+{"took":0.093,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.093 second(s)","timestamp":"2025-03-05T19:51:05.972Z"}
+{"took":0.093,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.093 second(s)","timestamp":"2025-03-05T19:51:05.972Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T19:51:26.258Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T19:51:26.258Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T19:51:26.258Z"}
+{"took":0.092,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.092 second(s)","timestamp":"2025-03-05T19:51:26.350Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T19:51:26.350Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T19:51:26.350Z"}
+{"took":0.089,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.089 second(s)","timestamp":"2025-03-05T19:51:26.439Z"}
+{"took":0.089,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.089 second(s)","timestamp":"2025-03-05T19:51:26.439Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T19:51:35.259Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T19:51:35.259Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T19:51:35.259Z"}
+{"took":0.085,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.085 second(s)","timestamp":"2025-03-05T19:51:35.344Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T19:51:35.344Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T19:51:35.344Z"}
+{"took":0.097,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.097 second(s)","timestamp":"2025-03-05T19:51:35.441Z"}
+{"took":0.097,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.097 second(s)","timestamp":"2025-03-05T19:51:35.441Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T19:51:56.249Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T19:51:56.249Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T19:51:56.249Z"}
+{"took":0.091,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.091 second(s)","timestamp":"2025-03-05T19:51:56.340Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T19:51:56.340Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T19:51:56.340Z"}
+{"took":0.091,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.091 second(s)","timestamp":"2025-03-05T19:51:56.431Z"}
+{"took":0.091,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.091 second(s)","timestamp":"2025-03-05T19:51:56.431Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T19:52:02.672Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T19:52:02.672Z"}
+{"took":0.001,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0.001 second(s)","timestamp":"2025-03-05T19:52:02.673Z"}
+{"took":0.092,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.092 second(s)","timestamp":"2025-03-05T19:52:02.764Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T19:52:02.764Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T19:52:02.764Z"}
+{"took":0.105,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.105 second(s)","timestamp":"2025-03-05T19:52:02.869Z"}
+{"took":0.105,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.105 second(s)","timestamp":"2025-03-05T19:52:02.869Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T19:52:20.801Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T19:52:20.801Z"}
+{"took":0.001,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0.001 second(s)","timestamp":"2025-03-05T19:52:20.802Z"}
+{"took":0.084,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.084 second(s)","timestamp":"2025-03-05T19:52:20.885Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T19:52:20.885Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T19:52:20.885Z"}
+{"took":0.095,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.095 second(s)","timestamp":"2025-03-05T19:52:20.980Z"}
+{"took":0.095,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.095 second(s)","timestamp":"2025-03-05T19:52:20.980Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T19:52:21.224Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T19:52:21.225Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T19:52:21.225Z"}
+{"took":0.09,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.09 second(s)","timestamp":"2025-03-05T19:52:21.314Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T19:52:21.315Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T19:52:21.315Z"}
+{"took":0.095,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.095 second(s)","timestamp":"2025-03-05T19:52:21.410Z"}
+{"took":0.095,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.095 second(s)","timestamp":"2025-03-05T19:52:21.410Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T19:52:21.462Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T19:52:21.462Z"}
+{"took":0.001,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0.001 second(s)","timestamp":"2025-03-05T19:52:21.463Z"}
+{"took":0.097,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.097 second(s)","timestamp":"2025-03-05T19:52:21.559Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T19:52:21.559Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T19:52:21.559Z"}
+{"took":0.106,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.106 second(s)","timestamp":"2025-03-05T19:52:21.665Z"}
+{"took":0.106,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.106 second(s)","timestamp":"2025-03-05T19:52:21.665Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T19:52:22.280Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T19:52:22.280Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T19:52:22.280Z"}
+{"took":0.103,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.103 second(s)","timestamp":"2025-03-05T19:52:22.383Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T19:52:22.384Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T19:52:22.384Z"}
+{"took":0.096,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.096 second(s)","timestamp":"2025-03-05T19:52:22.480Z"}
+{"took":0.096,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.096 second(s)","timestamp":"2025-03-05T19:52:22.480Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T19:52:58.735Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T19:52:58.735Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T19:52:58.735Z"}
+{"took":0.104,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.104 second(s)","timestamp":"2025-03-05T19:52:58.839Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T19:52:58.839Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T19:52:58.839Z"}
+{"took":0.106,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.106 second(s)","timestamp":"2025-03-05T19:52:58.945Z"}
+{"took":0.106,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.106 second(s)","timestamp":"2025-03-05T19:52:58.945Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T19:53:07.274Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T19:53:07.274Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T19:53:07.274Z"}
+{"took":0.106,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.106 second(s)","timestamp":"2025-03-05T19:53:07.380Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T19:53:07.380Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T19:53:07.380Z"}
+{"took":0.101,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.101 second(s)","timestamp":"2025-03-05T19:53:07.481Z"}
+{"took":0.101,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.101 second(s)","timestamp":"2025-03-05T19:53:07.481Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T19:53:27.605Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T19:53:27.605Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T19:53:27.605Z"}
+{"took":0.09,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.09 second(s)","timestamp":"2025-03-05T19:53:27.695Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T19:53:27.695Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T19:53:27.695Z"}
+{"took":0.089,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.089 second(s)","timestamp":"2025-03-05T19:53:27.784Z"}
+{"took":0.089,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.089 second(s)","timestamp":"2025-03-05T19:53:27.784Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T19:53:28.443Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T19:53:28.443Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T19:53:28.443Z"}
+{"took":0.091,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.091 second(s)","timestamp":"2025-03-05T19:53:28.534Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T19:53:28.534Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T19:53:28.534Z"}
+{"took":0.093,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.093 second(s)","timestamp":"2025-03-05T19:53:28.627Z"}
+{"took":0.093,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.093 second(s)","timestamp":"2025-03-05T19:53:28.627Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T19:54:06.135Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T19:54:06.135Z"}
+{"took":0.001,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0.001 second(s)","timestamp":"2025-03-05T19:54:06.136Z"}
+{"took":0.095,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.095 second(s)","timestamp":"2025-03-05T19:54:06.230Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T19:54:06.230Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T19:54:06.230Z"}
+{"took":0.093,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.093 second(s)","timestamp":"2025-03-05T19:54:06.323Z"}
+{"took":0.093,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.093 second(s)","timestamp":"2025-03-05T19:54:06.323Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T19:55:06.889Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T19:55:06.889Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T19:55:06.889Z"}
+{"took":0.091,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.091 second(s)","timestamp":"2025-03-05T19:55:06.980Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T19:55:06.980Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T19:55:06.980Z"}
+{"took":0.085,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.085 second(s)","timestamp":"2025-03-05T19:55:07.065Z"}
+{"took":0.086,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.086 second(s)","timestamp":"2025-03-05T19:55:07.066Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T19:57:39.704Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T19:57:39.704Z"}
+{"took":0.001,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0.001 second(s)","timestamp":"2025-03-05T19:57:39.705Z"}
+{"took":0.093,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.093 second(s)","timestamp":"2025-03-05T19:57:39.796Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T19:57:39.796Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T19:57:39.796Z"}
+{"took":0.091,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.091 second(s)","timestamp":"2025-03-05T19:57:39.887Z"}
+{"took":0.091,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.091 second(s)","timestamp":"2025-03-05T19:57:39.887Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T19:59:56.724Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T19:59:56.724Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T19:59:56.724Z"}
+{"took":0.082,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.082 second(s)","timestamp":"2025-03-05T19:59:56.806Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T19:59:56.806Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T19:59:56.806Z"}
+{"took":0.086,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.086 second(s)","timestamp":"2025-03-05T19:59:56.892Z"}
+{"took":0.086,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.086 second(s)","timestamp":"2025-03-05T19:59:56.892Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:02:38.091Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:02:38.092Z"}
+{"took":0.001,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0.001 second(s)","timestamp":"2025-03-05T20:02:38.093Z"}
+{"took":0.106,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.106 second(s)","timestamp":"2025-03-05T20:02:38.197Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:02:38.197Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:02:38.197Z"}
+{"took":0.09,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.09 second(s)","timestamp":"2025-03-05T20:02:38.287Z"}
+{"took":0.09,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.09 second(s)","timestamp":"2025-03-05T20:02:38.287Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:06:30.406Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:06:30.406Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:06:30.406Z"}
+{"took":0.095,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.095 second(s)","timestamp":"2025-03-05T20:06:30.501Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:06:30.501Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:06:30.501Z"}
+{"took":0.084,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.084 second(s)","timestamp":"2025-03-05T20:06:30.585Z"}
+{"took":0.084,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.084 second(s)","timestamp":"2025-03-05T20:06:30.585Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:08:37.257Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:08:37.257Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:08:37.257Z"}
+{"took":0.098,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.098 second(s)","timestamp":"2025-03-05T20:08:37.355Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:08:37.355Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:08:37.355Z"}
+{"took":0.089,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.089 second(s)","timestamp":"2025-03-05T20:08:37.444Z"}
+{"took":0.089,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.089 second(s)","timestamp":"2025-03-05T20:08:37.444Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:08:44.182Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:08:44.182Z"}
+{"took":0.001,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0.001 second(s)","timestamp":"2025-03-05T20:08:44.183Z"}
+{"took":0.104,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.104 second(s)","timestamp":"2025-03-05T20:08:44.286Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:08:44.286Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:08:44.286Z"}
+{"took":0.095,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.095 second(s)","timestamp":"2025-03-05T20:08:44.381Z"}
+{"took":0.095,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.095 second(s)","timestamp":"2025-03-05T20:08:44.381Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:09:34.606Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:09:34.606Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:09:34.606Z"}
+{"took":0.087,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.087 second(s)","timestamp":"2025-03-05T20:09:34.693Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:09:34.693Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:09:34.693Z"}
+{"took":0.096,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.096 second(s)","timestamp":"2025-03-05T20:09:34.789Z"}
+{"took":0.096,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.096 second(s)","timestamp":"2025-03-05T20:09:34.789Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:15:52.827Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:15:52.827Z"}
+{"took":0.001,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0.001 second(s)","timestamp":"2025-03-05T20:15:52.828Z"}
+{"took":0.097,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.097 second(s)","timestamp":"2025-03-05T20:15:52.924Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:15:52.924Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:15:52.924Z"}
+{"took":0.098,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.098 second(s)","timestamp":"2025-03-05T20:15:53.022Z"}
+{"took":0.098,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.098 second(s)","timestamp":"2025-03-05T20:15:53.022Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:15:54.945Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:15:54.945Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:15:54.945Z"}
+{"took":0.086,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.086 second(s)","timestamp":"2025-03-05T20:15:55.031Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:15:55.031Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:15:55.031Z"}
+{"took":0.09,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.09 second(s)","timestamp":"2025-03-05T20:15:55.121Z"}
+{"took":0.09,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.09 second(s)","timestamp":"2025-03-05T20:15:55.121Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:15:55.691Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:15:55.691Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:15:55.691Z"}
+{"took":0.088,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.088 second(s)","timestamp":"2025-03-05T20:15:55.779Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:15:55.779Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:15:55.779Z"}
+{"took":0.087,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.087 second(s)","timestamp":"2025-03-05T20:15:55.866Z"}
+{"took":0.087,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.087 second(s)","timestamp":"2025-03-05T20:15:55.866Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:15:56.361Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:15:56.361Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:15:56.361Z"}
+{"took":0.089,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.089 second(s)","timestamp":"2025-03-05T20:15:56.451Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:15:56.451Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:15:56.451Z"}
+{"took":0.097,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.097 second(s)","timestamp":"2025-03-05T20:15:56.548Z"}
+{"took":0.098,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.098 second(s)","timestamp":"2025-03-05T20:15:56.549Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:15:57.068Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:15:57.068Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:15:57.068Z"}
+{"took":0.082,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.082 second(s)","timestamp":"2025-03-05T20:15:57.150Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:15:57.150Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:15:57.150Z"}
+{"took":0.087,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.087 second(s)","timestamp":"2025-03-05T20:15:57.237Z"}
+{"took":0.087,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.087 second(s)","timestamp":"2025-03-05T20:15:57.237Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:17:14.320Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:17:14.320Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:17:14.320Z"}
+{"took":0.095,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.095 second(s)","timestamp":"2025-03-05T20:17:14.415Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:17:14.415Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:17:14.415Z"}
+{"took":0.086,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.086 second(s)","timestamp":"2025-03-05T20:17:14.501Z"}
+{"took":0.086,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.086 second(s)","timestamp":"2025-03-05T20:17:14.501Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:17:53.247Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:17:53.247Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:17:53.247Z"}
+{"took":0.084,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.084 second(s)","timestamp":"2025-03-05T20:17:53.331Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:17:53.331Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:17:53.331Z"}
+{"took":0.089,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.089 second(s)","timestamp":"2025-03-05T20:17:53.420Z"}
+{"took":0.089,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.089 second(s)","timestamp":"2025-03-05T20:17:53.420Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:19:21.599Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:19:21.599Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:19:21.599Z"}
+{"took":0.087,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.087 second(s)","timestamp":"2025-03-05T20:19:21.686Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:19:21.686Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:19:21.686Z"}
+{"took":0.098,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.098 second(s)","timestamp":"2025-03-05T20:19:21.784Z"}
+{"took":0.098,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.098 second(s)","timestamp":"2025-03-05T20:19:21.784Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:20:14.464Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:20:14.465Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:20:14.465Z"}
+{"took":0.087,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.087 second(s)","timestamp":"2025-03-05T20:20:14.551Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:20:14.551Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:20:14.551Z"}
+{"took":0.086,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.086 second(s)","timestamp":"2025-03-05T20:20:14.638Z"}
+{"took":0.087,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.087 second(s)","timestamp":"2025-03-05T20:20:14.638Z"}
+{"level":"silly","message":"[permit:context:builder:api/dashboard/get] started","timestamp":"2025-03-05T20:21:55.591Z"}
+{"level":"silly","message":"[permit:context:builder:services/dashboard/get] started","timestamp":"2025-03-05T20:21:55.591Z"}
+{"level":"silly","message":"[permit:context:builder:api/records/get] started","timestamp":"2025-03-05T20:21:55.596Z"}
+{"level":"silly","message":"[permit:context:builder:services/records/get] started","timestamp":"2025-03-05T20:21:55.596Z"}
+{"took":0.159,"level":"silly","message":"[permit:context:builder:api/records/get] took: 0.159 second(s)","timestamp":"2025-03-05T20:21:55.754Z"}
+{"took":0.221,"level":"silly","message":"[permit:context:builder:services/dashboard/get] took: 0.221 second(s)","timestamp":"2025-03-05T20:21:55.812Z"}
+{"took":0.221,"level":"silly","message":"[permit:context:builder:api/dashboard/get] took: 0.221 second(s)","timestamp":"2025-03-05T20:21:55.812Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:22:07.685Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:22:07.685Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:22:07.685Z"}
+{"took":0.091,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.091 second(s)","timestamp":"2025-03-05T20:22:07.777Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:22:07.777Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:22:07.777Z"}
+{"took":0.089,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.089 second(s)","timestamp":"2025-03-05T20:22:07.866Z"}
+{"took":0.089,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.089 second(s)","timestamp":"2025-03-05T20:22:07.866Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:22:32.581Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:22:32.581Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:22:32.581Z"}
+{"took":0.085,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.085 second(s)","timestamp":"2025-03-05T20:22:32.666Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:22:32.666Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:22:32.666Z"}
+{"took":0.093,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.093 second(s)","timestamp":"2025-03-05T20:22:32.759Z"}
+{"took":0.093,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.093 second(s)","timestamp":"2025-03-05T20:22:32.759Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:23:25.547Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:23:25.547Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:23:25.547Z"}
+{"took":0.093,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.093 second(s)","timestamp":"2025-03-05T20:23:25.640Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:23:25.640Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:23:25.640Z"}
+{"took":0.088,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.088 second(s)","timestamp":"2025-03-05T20:23:25.728Z"}
+{"took":0.088,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.088 second(s)","timestamp":"2025-03-05T20:23:25.728Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:25:00.894Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:25:00.894Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:25:00.894Z"}
+{"took":0.11,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.11 second(s)","timestamp":"2025-03-05T20:25:01.004Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:25:01.004Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:25:01.004Z"}
+{"took":0.089,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.089 second(s)","timestamp":"2025-03-05T20:25:01.094Z"}
+{"took":0.09,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.09 second(s)","timestamp":"2025-03-05T20:25:01.094Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:25:33.546Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:25:33.546Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:25:33.546Z"}
+{"took":0.079,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.079 second(s)","timestamp":"2025-03-05T20:25:33.625Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:25:33.625Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:25:33.625Z"}
+{"took":0.088,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.088 second(s)","timestamp":"2025-03-05T20:25:33.713Z"}
+{"took":0.088,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.088 second(s)","timestamp":"2025-03-05T20:25:33.713Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:25:41.368Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:25:41.368Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:25:41.368Z"}
+{"took":0.093,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.093 second(s)","timestamp":"2025-03-05T20:25:41.461Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:25:41.461Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:25:41.461Z"}
+{"took":0.085,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.085 second(s)","timestamp":"2025-03-05T20:25:41.547Z"}
+{"took":0.086,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.086 second(s)","timestamp":"2025-03-05T20:25:41.547Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:25:57.099Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:25:57.099Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:25:57.099Z"}
+{"took":0.088,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.088 second(s)","timestamp":"2025-03-05T20:25:57.187Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:25:57.187Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:25:57.187Z"}
+{"took":0.095,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.095 second(s)","timestamp":"2025-03-05T20:25:57.282Z"}
+{"took":0.096,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.096 second(s)","timestamp":"2025-03-05T20:25:57.283Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:26:49.691Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:26:49.691Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:26:49.691Z"}
+{"took":0.083,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.083 second(s)","timestamp":"2025-03-05T20:26:49.774Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:26:49.774Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:26:49.774Z"}
+{"took":0.087,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.087 second(s)","timestamp":"2025-03-05T20:26:49.861Z"}
+{"took":0.087,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.087 second(s)","timestamp":"2025-03-05T20:26:49.861Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:28:14.537Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:28:14.537Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:28:14.537Z"}
+{"took":0.089,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.089 second(s)","timestamp":"2025-03-05T20:28:14.626Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:28:14.626Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:28:14.626Z"}
+{"took":0.096,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.096 second(s)","timestamp":"2025-03-05T20:28:14.722Z"}
+{"took":0.096,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.096 second(s)","timestamp":"2025-03-05T20:28:14.722Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:29:39.383Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:29:39.383Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:29:39.383Z"}
+{"took":0.082,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.082 second(s)","timestamp":"2025-03-05T20:29:39.465Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:29:39.466Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:29:39.466Z"}
+{"took":0.102,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.102 second(s)","timestamp":"2025-03-05T20:29:39.568Z"}
+{"took":0.102,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.102 second(s)","timestamp":"2025-03-05T20:29:39.568Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:30:40.102Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:30:40.102Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:30:40.102Z"}
+{"took":0.085,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.085 second(s)","timestamp":"2025-03-05T20:30:40.187Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:30:40.187Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:30:40.187Z"}
+{"took":0.094,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.094 second(s)","timestamp":"2025-03-05T20:30:40.281Z"}
+{"took":0.094,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.094 second(s)","timestamp":"2025-03-05T20:30:40.281Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:30:48.851Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:30:48.851Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:30:48.851Z"}
+{"took":0.094,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.094 second(s)","timestamp":"2025-03-05T20:30:48.944Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:30:48.945Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:30:48.945Z"}
+{"took":0.103,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.103 second(s)","timestamp":"2025-03-05T20:30:49.048Z"}
+{"took":0.103,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.103 second(s)","timestamp":"2025-03-05T20:30:49.048Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:31:21.716Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:31:21.716Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:31:21.716Z"}
+{"took":0.085,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.085 second(s)","timestamp":"2025-03-05T20:31:21.801Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:31:21.801Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:31:21.801Z"}
+{"took":0.105,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.105 second(s)","timestamp":"2025-03-05T20:31:21.906Z"}
+{"took":0.105,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.105 second(s)","timestamp":"2025-03-05T20:31:21.906Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:32:24.774Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:32:24.774Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:32:24.774Z"}
+{"took":0.103,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.103 second(s)","timestamp":"2025-03-05T20:32:24.877Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:32:24.877Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:32:24.877Z"}
+{"took":0.109,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.109 second(s)","timestamp":"2025-03-05T20:32:24.986Z"}
+{"took":0.109,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.109 second(s)","timestamp":"2025-03-05T20:32:24.986Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:33:08.207Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:33:08.207Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:33:08.207Z"}
+{"took":0.09,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.09 second(s)","timestamp":"2025-03-05T20:33:08.297Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:33:08.297Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:33:08.297Z"}
+{"took":0.11,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.11 second(s)","timestamp":"2025-03-05T20:33:08.408Z"}
+{"took":0.111,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.111 second(s)","timestamp":"2025-03-05T20:33:08.408Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:34:38.187Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:34:38.187Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:34:38.187Z"}
+{"took":0.088,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.088 second(s)","timestamp":"2025-03-05T20:34:38.275Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:34:38.275Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:34:38.275Z"}
+{"took":0.089,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.089 second(s)","timestamp":"2025-03-05T20:34:38.364Z"}
+{"took":0.089,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.089 second(s)","timestamp":"2025-03-05T20:34:38.364Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:35:37.168Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:jhjhj] started","timestamp":"2025-03-05T20:35:37.168Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:jhjhj] took: 0 second(s)","timestamp":"2025-03-05T20:35:37.168Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:38:22.171Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:38:22.171Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:38:22.171Z"}
+{"took":0.094,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.094 second(s)","timestamp":"2025-03-05T20:38:22.265Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:38:22.265Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:38:22.265Z"}
+{"took":0.094,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.094 second(s)","timestamp":"2025-03-05T20:38:22.359Z"}
+{"took":0.094,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.094 second(s)","timestamp":"2025-03-05T20:38:22.359Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:38:43.403Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:38:43.403Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:38:43.403Z"}
+{"took":0.102,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.102 second(s)","timestamp":"2025-03-05T20:38:43.505Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:38:43.505Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:38:43.505Z"}
+{"took":0.101,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.101 second(s)","timestamp":"2025-03-05T20:38:43.606Z"}
+{"took":0.101,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.101 second(s)","timestamp":"2025-03-05T20:38:43.606Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:39:03.585Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:39:03.585Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:39:03.585Z"}
+{"took":0.087,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.087 second(s)","timestamp":"2025-03-05T20:39:03.672Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:39:03.672Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:39:03.672Z"}
+{"took":0.085,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.085 second(s)","timestamp":"2025-03-05T20:39:03.757Z"}
+{"took":0.085,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.085 second(s)","timestamp":"2025-03-05T20:39:03.757Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:39:35.890Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:39:35.891Z"}
+{"took":0.001,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0.001 second(s)","timestamp":"2025-03-05T20:39:35.891Z"}
+{"took":0.095,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.095 second(s)","timestamp":"2025-03-05T20:39:35.985Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/637df1e6354309ec4cd7a2ef] started","timestamp":"2025-03-05T20:39:35.986Z"}
+{"level":"silly","message":"[permit:context:builder:services/game:637df1e6354309ec4cd7a2ef] started","timestamp":"2025-03-05T20:39:35.986Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/set] started","timestamp":"2025-03-05T20:39:36.086Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:services/game/set] took: 0 second(s)","timestamp":"2025-03-05T20:39:36.086Z"}
+{"took":0.1,"level":"silly","message":"[permit:context:builder:services/game:637df1e6354309ec4cd7a2ef] took: 0.1 second(s)","timestamp":"2025-03-05T20:39:36.086Z"}
+{"took":0.21,"level":"silly","message":"[permit:context:builder:api/game/637df1e6354309ec4cd7a2ef] took: 0.21 second(s)","timestamp":"2025-03-05T20:39:36.196Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:40:16.664Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:40:16.664Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:40:16.664Z"}
+{"took":0.092,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.092 second(s)","timestamp":"2025-03-05T20:40:16.756Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:40:16.756Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:40:16.756Z"}
+{"took":0.092,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.092 second(s)","timestamp":"2025-03-05T20:40:16.848Z"}
+{"took":0.092,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.092 second(s)","timestamp":"2025-03-05T20:40:16.848Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:40:19.432Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:40:19.432Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:40:19.432Z"}
+{"took":0.106,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.106 second(s)","timestamp":"2025-03-05T20:40:19.538Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/637df1e6354309ec4cd7a2ef] started","timestamp":"2025-03-05T20:40:19.538Z"}
+{"level":"silly","message":"[permit:context:builder:services/game:637df1e6354309ec4cd7a2ef] started","timestamp":"2025-03-05T20:40:19.538Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/set] started","timestamp":"2025-03-05T20:40:19.633Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:services/game/set] took: 0 second(s)","timestamp":"2025-03-05T20:40:19.633Z"}
+{"took":0.096,"level":"silly","message":"[permit:context:builder:services/game:637df1e6354309ec4cd7a2ef] took: 0.096 second(s)","timestamp":"2025-03-05T20:40:19.634Z"}
+{"took":0.193,"level":"silly","message":"[permit:context:builder:api/game/637df1e6354309ec4cd7a2ef] took: 0.193 second(s)","timestamp":"2025-03-05T20:40:19.732Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:41:30.323Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:41:30.323Z"}
+{"took":0.001,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0.001 second(s)","timestamp":"2025-03-05T20:41:30.324Z"}
+{"took":0.089,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.089 second(s)","timestamp":"2025-03-05T20:41:30.412Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:41:30.412Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:41:30.412Z"}
+{"took":0.093,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.093 second(s)","timestamp":"2025-03-05T20:41:30.505Z"}
+{"took":0.093,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.093 second(s)","timestamp":"2025-03-05T20:41:30.506Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:41:32.601Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:41:32.601Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:41:32.601Z"}
+{"took":0.108,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.108 second(s)","timestamp":"2025-03-05T20:41:32.709Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/637df1e6354309ec4cd7a2ef] started","timestamp":"2025-03-05T20:41:32.709Z"}
+{"level":"silly","message":"[permit:context:builder:services/game:637df1e6354309ec4cd7a2ef] started","timestamp":"2025-03-05T20:41:32.709Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/set] started","timestamp":"2025-03-05T20:41:32.805Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:services/game/set] took: 0 second(s)","timestamp":"2025-03-05T20:41:32.805Z"}
+{"took":0.096,"level":"silly","message":"[permit:context:builder:services/game:637df1e6354309ec4cd7a2ef] took: 0.096 second(s)","timestamp":"2025-03-05T20:41:32.805Z"}
+{"took":0.191,"level":"silly","message":"[permit:context:builder:api/game/637df1e6354309ec4cd7a2ef] took: 0.191 second(s)","timestamp":"2025-03-05T20:41:32.900Z"}
+{"level":"silly","message":"[server:settings/database:configure] started","timestamp":"2025-03-05T20:41:40.979Z"}
+{"url":"mongodb+srv://akkisaini492:9050555127@cluster0.1okcvoz.mongodb.net/test","database":"Result","level":"info","message":"[server:settings/database:configure] connecting to","timestamp":"2025-03-05T20:41:40.980Z"}
+{"level":"silly","message":"[server:settings/express/configure] started","timestamp":"2025-03-05T20:41:41.003Z"}
+{"took":0.001,"level":"silly","message":"[server:settings/express/configure] took: 0.001 second(s)","timestamp":"2025-03-05T20:41:41.004Z"}
+{"level":"silly","message":"[server:settings:routes:configure] started","timestamp":"2025-03-05T20:41:41.104Z"}
+{"took":0.001,"level":"silly","message":"[server:settings:routes:configure] took: 0.001 second(s)","timestamp":"2025-03-05T20:41:41.105Z"}
+{"level":"silly","message":"[server:app:boot] started","timestamp":"2025-03-05T20:41:41.105Z"}
+{"level":"info","message":"[server:app:boot] environment:  undefined","timestamp":"2025-03-05T20:41:41.105Z"}
+{"level":"info","message":"[server:app:boot] starting server ...","timestamp":"2025-03-05T20:41:41.105Z"}
+{"took":0.002,"level":"silly","message":"[server:app:boot] took: 0.002 second(s)","timestamp":"2025-03-05T20:41:41.107Z"}
+{"level":"info","message":"[server:settings/database:configure] DB Connected","timestamp":"2025-03-05T20:41:42.543Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:41:44.378Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:41:44.378Z"}
+{"took":0.001,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0.001 second(s)","timestamp":"2025-03-05T20:41:44.379Z"}
+{"took":0.101,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.101 second(s)","timestamp":"2025-03-05T20:41:44.479Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:41:44.479Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:41:44.479Z"}
+{"took":0.117,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.117 second(s)","timestamp":"2025-03-05T20:41:44.596Z"}
+{"took":0.118,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.118 second(s)","timestamp":"2025-03-05T20:41:44.597Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:41:46.824Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:41:46.824Z"}
+{"took":0.001,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0.001 second(s)","timestamp":"2025-03-05T20:41:46.825Z"}
+{"took":0.098,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.098 second(s)","timestamp":"2025-03-05T20:41:46.923Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/637df1e6354309ec4cd7a2ef] started","timestamp":"2025-03-05T20:41:46.923Z"}
+{"level":"silly","message":"[permit:context:builder:services/game:637df1e6354309ec4cd7a2ef] started","timestamp":"2025-03-05T20:41:46.923Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/set] started","timestamp":"2025-03-05T20:41:47.028Z"}
+{"took":0.003,"level":"silly","message":"[permit:context:builder:services/game/set] took: 0.003 second(s)","timestamp":"2025-03-05T20:41:47.031Z"}
+{"took":0.108,"level":"silly","message":"[permit:context:builder:services/game:637df1e6354309ec4cd7a2ef] took: 0.108 second(s)","timestamp":"2025-03-05T20:41:47.031Z"}
+{"took":0.225,"level":"silly","message":"[permit:context:builder:api/game/637df1e6354309ec4cd7a2ef] took: 0.225 second(s)","timestamp":"2025-03-05T20:41:47.148Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:41:48.944Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:41:48.944Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:41:48.944Z"}
+{"took":0.102,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.102 second(s)","timestamp":"2025-03-05T20:41:49.046Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:41:49.046Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:41:49.046Z"}
+{"took":0.108,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.108 second(s)","timestamp":"2025-03-05T20:41:49.154Z"}
+{"took":0.108,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.108 second(s)","timestamp":"2025-03-05T20:41:49.154Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:42:05.260Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:42:05.260Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:42:05.260Z"}
+{"took":0.105,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.105 second(s)","timestamp":"2025-03-05T20:42:05.365Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:42:05.365Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:42:05.365Z"}
+{"took":0.107,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.107 second(s)","timestamp":"2025-03-05T20:42:05.472Z"}
+{"took":0.107,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.107 second(s)","timestamp":"2025-03-05T20:42:05.472Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:42:06.434Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:42:06.435Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:42:06.435Z"}
+{"took":0.112,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.112 second(s)","timestamp":"2025-03-05T20:42:06.546Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/637df1e6354309ec4cd7a2ef] started","timestamp":"2025-03-05T20:42:06.546Z"}
+{"level":"silly","message":"[permit:context:builder:services/game:637df1e6354309ec4cd7a2ef] started","timestamp":"2025-03-05T20:42:06.546Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/set] started","timestamp":"2025-03-05T20:42:06.646Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:services/game/set] took: 0 second(s)","timestamp":"2025-03-05T20:42:06.646Z"}
+{"took":0.1,"level":"silly","message":"[permit:context:builder:services/game:637df1e6354309ec4cd7a2ef] took: 0.1 second(s)","timestamp":"2025-03-05T20:42:06.646Z"}
+{"took":0.199,"level":"silly","message":"[permit:context:builder:api/game/637df1e6354309ec4cd7a2ef] took: 0.199 second(s)","timestamp":"2025-03-05T20:42:06.745Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:42:08.077Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:42:08.077Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:42:08.077Z"}
+{"took":0.09,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.09 second(s)","timestamp":"2025-03-05T20:42:08.167Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:42:08.168Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:42:08.168Z"}
+{"took":0.088,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.088 second(s)","timestamp":"2025-03-05T20:42:08.256Z"}
+{"took":0.089,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.089 second(s)","timestamp":"2025-03-05T20:42:08.256Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:42:09.028Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:42:09.028Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:42:09.028Z"}
+{"took":0.097,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.097 second(s)","timestamp":"2025-03-05T20:42:09.125Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:42:09.125Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:42:09.125Z"}
+{"took":0.102,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.102 second(s)","timestamp":"2025-03-05T20:42:09.227Z"}
+{"took":0.102,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.102 second(s)","timestamp":"2025-03-05T20:42:09.227Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:42:09.898Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:42:09.898Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:42:09.898Z"}
+{"took":0.087,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.087 second(s)","timestamp":"2025-03-05T20:42:09.985Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:42:09.986Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:42:09.986Z"}
+{"took":0.099,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.099 second(s)","timestamp":"2025-03-05T20:42:10.085Z"}
+{"took":0.099,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.099 second(s)","timestamp":"2025-03-05T20:42:10.085Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:42:10.866Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:42:10.867Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:42:10.867Z"}
+{"took":0.12,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.12 second(s)","timestamp":"2025-03-05T20:42:10.986Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/637df1e6354309ec4cd7a2ef] started","timestamp":"2025-03-05T20:42:10.986Z"}
+{"level":"silly","message":"[permit:context:builder:services/game:637df1e6354309ec4cd7a2ef] started","timestamp":"2025-03-05T20:42:10.986Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/set] started","timestamp":"2025-03-05T20:42:11.086Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:services/game/set] took: 0 second(s)","timestamp":"2025-03-05T20:42:11.086Z"}
+{"took":0.1,"level":"silly","message":"[permit:context:builder:services/game:637df1e6354309ec4cd7a2ef] took: 0.1 second(s)","timestamp":"2025-03-05T20:42:11.086Z"}
+{"took":0.204,"level":"silly","message":"[permit:context:builder:api/game/637df1e6354309ec4cd7a2ef] took: 0.204 second(s)","timestamp":"2025-03-05T20:42:11.190Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:42:12.024Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:42:12.024Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:42:12.024Z"}
+{"took":0.102,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.102 second(s)","timestamp":"2025-03-05T20:42:12.126Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:42:12.126Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:42:12.126Z"}
+{"took":0.107,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.107 second(s)","timestamp":"2025-03-05T20:42:12.233Z"}
+{"took":0.107,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.107 second(s)","timestamp":"2025-03-05T20:42:12.233Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:42:13.093Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:42:13.093Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:42:13.093Z"}
+{"took":0.087,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.087 second(s)","timestamp":"2025-03-05T20:42:13.180Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:42:13.181Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:42:13.181Z"}
+{"took":0.102,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.102 second(s)","timestamp":"2025-03-05T20:42:13.283Z"}
+{"took":0.102,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.102 second(s)","timestamp":"2025-03-05T20:42:13.283Z"}
+{"level":"silly","message":"[server:settings/database:configure] started","timestamp":"2025-03-05T20:43:29.638Z"}
+{"url":"mongodb+srv://akkisaini492:9050555127@cluster0.1okcvoz.mongodb.net/test","database":"Result","level":"info","message":"[server:settings/database:configure] connecting to","timestamp":"2025-03-05T20:43:29.638Z"}
+{"level":"silly","message":"[server:settings/express/configure] started","timestamp":"2025-03-05T20:43:29.659Z"}
+{"took":0.001,"level":"silly","message":"[server:settings/express/configure] took: 0.001 second(s)","timestamp":"2025-03-05T20:43:29.660Z"}
+{"level":"silly","message":"[server:settings:routes:configure] started","timestamp":"2025-03-05T20:43:29.773Z"}
+{"took":0.001,"level":"silly","message":"[server:settings:routes:configure] took: 0.001 second(s)","timestamp":"2025-03-05T20:43:29.774Z"}
+{"level":"silly","message":"[server:app:boot] started","timestamp":"2025-03-05T20:43:29.774Z"}
+{"level":"info","message":"[server:app:boot] environment:  undefined","timestamp":"2025-03-05T20:43:29.774Z"}
+{"level":"info","message":"[server:app:boot] starting server ...","timestamp":"2025-03-05T20:43:29.774Z"}
+{"took":0.003,"level":"silly","message":"[server:app:boot] took: 0.003 second(s)","timestamp":"2025-03-05T20:43:29.777Z"}
+{"level":"info","message":"[server:settings/database:configure] DB Connected","timestamp":"2025-03-05T20:43:31.026Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:43:31.868Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:43:31.868Z"}
+{"took":0.001,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0.001 second(s)","timestamp":"2025-03-05T20:43:31.869Z"}
+{"took":0.1,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.1 second(s)","timestamp":"2025-03-05T20:43:31.968Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:43:31.968Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:43:31.968Z"}
+{"took":0.094,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.094 second(s)","timestamp":"2025-03-05T20:43:32.062Z"}
+{"took":0.094,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.094 second(s)","timestamp":"2025-03-05T20:43:32.062Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:43:33.977Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:43:33.978Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:43:33.978Z"}
+{"took":0.105,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.105 second(s)","timestamp":"2025-03-05T20:43:34.082Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/637df1e6354309ec4cd7a2ef] started","timestamp":"2025-03-05T20:43:34.082Z"}
+{"level":"silly","message":"[permit:context:builder:services/game:637df1e6354309ec4cd7a2ef] started","timestamp":"2025-03-05T20:43:34.082Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/set] started","timestamp":"2025-03-05T20:43:34.187Z"}
+{"took":0.002,"level":"silly","message":"[permit:context:builder:services/game/set] took: 0.002 second(s)","timestamp":"2025-03-05T20:43:34.189Z"}
+{"took":0.107,"level":"silly","message":"[permit:context:builder:services/game:637df1e6354309ec4cd7a2ef] took: 0.107 second(s)","timestamp":"2025-03-05T20:43:34.189Z"}
+{"took":0.205,"level":"silly","message":"[permit:context:builder:api/game/637df1e6354309ec4cd7a2ef] took: 0.205 second(s)","timestamp":"2025-03-05T20:43:34.287Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:43:35.849Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:43:35.849Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:43:35.849Z"}
+{"took":0.099,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.099 second(s)","timestamp":"2025-03-05T20:43:35.948Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:43:35.948Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:43:35.948Z"}
+{"took":0.091,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.091 second(s)","timestamp":"2025-03-05T20:43:36.039Z"}
+{"took":0.091,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.091 second(s)","timestamp":"2025-03-05T20:43:36.039Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:43:38.141Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:43:38.141Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:43:38.141Z"}
+{"took":0.101,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.101 second(s)","timestamp":"2025-03-05T20:43:38.242Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/637df1e6354309ec4cd7a2ef] started","timestamp":"2025-03-05T20:43:38.242Z"}
+{"level":"silly","message":"[permit:context:builder:services/game:637df1e6354309ec4cd7a2ef] started","timestamp":"2025-03-05T20:43:38.242Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/set] started","timestamp":"2025-03-05T20:43:38.347Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:services/game/set] took: 0 second(s)","timestamp":"2025-03-05T20:43:38.347Z"}
+{"took":0.105,"level":"silly","message":"[permit:context:builder:services/game:637df1e6354309ec4cd7a2ef] took: 0.105 second(s)","timestamp":"2025-03-05T20:43:38.347Z"}
+{"took":0.205,"level":"silly","message":"[permit:context:builder:api/game/637df1e6354309ec4cd7a2ef] took: 0.205 second(s)","timestamp":"2025-03-05T20:43:38.447Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:43:39.356Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:43:39.356Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:43:39.356Z"}
+{"took":0.091,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.091 second(s)","timestamp":"2025-03-05T20:43:39.447Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:43:39.447Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:43:39.448Z"}
+{"took":0.1,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.1 second(s)","timestamp":"2025-03-05T20:43:39.548Z"}
+{"took":0.101,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.101 second(s)","timestamp":"2025-03-05T20:43:39.548Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:43:40.353Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:43:40.354Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:43:40.354Z"}
+{"took":0.106,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.106 second(s)","timestamp":"2025-03-05T20:43:40.459Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/637df1e6354309ec4cd7a2ef] started","timestamp":"2025-03-05T20:43:40.459Z"}
+{"level":"silly","message":"[permit:context:builder:services/game:637df1e6354309ec4cd7a2ef] started","timestamp":"2025-03-05T20:43:40.459Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/set] started","timestamp":"2025-03-05T20:43:40.561Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:services/game/set] took: 0 second(s)","timestamp":"2025-03-05T20:43:40.561Z"}
+{"took":0.102,"level":"silly","message":"[permit:context:builder:services/game:637df1e6354309ec4cd7a2ef] took: 0.102 second(s)","timestamp":"2025-03-05T20:43:40.561Z"}
+{"took":0.208,"level":"silly","message":"[permit:context:builder:api/game/637df1e6354309ec4cd7a2ef] took: 0.208 second(s)","timestamp":"2025-03-05T20:43:40.667Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:43:41.759Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:43:41.759Z"}
+{"took":0.001,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0.001 second(s)","timestamp":"2025-03-05T20:43:41.760Z"}
+{"took":0.092,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.092 second(s)","timestamp":"2025-03-05T20:43:41.851Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:43:41.851Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:43:41.851Z"}
+{"took":0.092,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.092 second(s)","timestamp":"2025-03-05T20:43:41.943Z"}
+{"took":0.092,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.092 second(s)","timestamp":"2025-03-05T20:43:41.943Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:45:08.491Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:45:08.491Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:45:08.491Z"}
+{"took":0.092,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.092 second(s)","timestamp":"2025-03-05T20:45:08.583Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:45:08.583Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:45:08.584Z"}
+{"took":0.114,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.114 second(s)","timestamp":"2025-03-05T20:45:08.698Z"}
+{"took":0.115,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.115 second(s)","timestamp":"2025-03-05T20:45:08.698Z"}
+{"level":"silly","message":"[server:settings/database:configure] started","timestamp":"2025-03-05T20:45:13.582Z"}
+{"url":"mongodb+srv://akkisaini492:9050555127@cluster0.1okcvoz.mongodb.net/test","database":"Result","level":"info","message":"[server:settings/database:configure] connecting to","timestamp":"2025-03-05T20:45:13.582Z"}
+{"level":"silly","message":"[server:settings/express/configure] started","timestamp":"2025-03-05T20:45:13.604Z"}
+{"took":0,"level":"silly","message":"[server:settings/express/configure] took: 0 second(s)","timestamp":"2025-03-05T20:45:13.604Z"}
+{"level":"silly","message":"[server:settings:routes:configure] started","timestamp":"2025-03-05T20:45:13.691Z"}
+{"took":0.001,"level":"silly","message":"[server:settings:routes:configure] took: 0.001 second(s)","timestamp":"2025-03-05T20:45:13.691Z"}
+{"level":"silly","message":"[server:app:boot] started","timestamp":"2025-03-05T20:45:13.691Z"}
+{"level":"info","message":"[server:app:boot] environment:  undefined","timestamp":"2025-03-05T20:45:13.691Z"}
+{"level":"info","message":"[server:app:boot] starting server ...","timestamp":"2025-03-05T20:45:13.691Z"}
+{"took":0.002,"level":"silly","message":"[server:app:boot] took: 0.002 second(s)","timestamp":"2025-03-05T20:45:13.693Z"}
+{"level":"info","message":"[server:settings/database:configure] DB Connected","timestamp":"2025-03-05T20:45:15.048Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:45:15.438Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:45:15.438Z"}
+{"took":0.001,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0.001 second(s)","timestamp":"2025-03-05T20:45:15.439Z"}
+{"took":0.115,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.115 second(s)","timestamp":"2025-03-05T20:45:15.554Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:45:15.554Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:45:15.554Z"}
+{"took":0.099,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.099 second(s)","timestamp":"2025-03-05T20:45:15.653Z"}
+{"took":0.099,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.099 second(s)","timestamp":"2025-03-05T20:45:15.653Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:45:17.026Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:45:17.026Z"}
+{"took":0.001,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0.001 second(s)","timestamp":"2025-03-05T20:45:17.027Z"}
+{"took":0.127,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.127 second(s)","timestamp":"2025-03-05T20:45:17.153Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/637df1e6354309ec4cd7a2ef] started","timestamp":"2025-03-05T20:45:17.154Z"}
+{"level":"silly","message":"[permit:context:builder:services/game:637df1e6354309ec4cd7a2ef] started","timestamp":"2025-03-05T20:45:17.154Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/set] started","timestamp":"2025-03-05T20:45:17.248Z"}
+{"took":0.002,"level":"silly","message":"[permit:context:builder:services/game/set] took: 0.002 second(s)","timestamp":"2025-03-05T20:45:17.250Z"}
+{"took":0.096,"level":"silly","message":"[permit:context:builder:services/game:637df1e6354309ec4cd7a2ef] took: 0.096 second(s)","timestamp":"2025-03-05T20:45:17.250Z"}
+{"took":0.193,"level":"silly","message":"[permit:context:builder:api/game/637df1e6354309ec4cd7a2ef] took: 0.193 second(s)","timestamp":"2025-03-05T20:45:17.347Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:45:18.062Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:45:18.062Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:45:18.062Z"}
+{"took":0.086,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.086 second(s)","timestamp":"2025-03-05T20:45:18.148Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:45:18.148Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:45:18.148Z"}
+{"took":0.092,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.092 second(s)","timestamp":"2025-03-05T20:45:18.240Z"}
+{"took":0.093,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.093 second(s)","timestamp":"2025-03-05T20:45:18.241Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:45:18.976Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:45:18.976Z"}
+{"took":0.001,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0.001 second(s)","timestamp":"2025-03-05T20:45:18.977Z"}
+{"took":0.103,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.103 second(s)","timestamp":"2025-03-05T20:45:19.079Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/637df1e6354309ec4cd7a2ef] started","timestamp":"2025-03-05T20:45:19.079Z"}
+{"level":"silly","message":"[permit:context:builder:services/game:637df1e6354309ec4cd7a2ef] started","timestamp":"2025-03-05T20:45:19.079Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/set] started","timestamp":"2025-03-05T20:45:19.179Z"}
+{"took":0.001,"level":"silly","message":"[permit:context:builder:services/game/set] took: 0.001 second(s)","timestamp":"2025-03-05T20:45:19.179Z"}
+{"took":0.1,"level":"silly","message":"[permit:context:builder:services/game:637df1e6354309ec4cd7a2ef] took: 0.1 second(s)","timestamp":"2025-03-05T20:45:19.179Z"}
+{"took":0.207,"level":"silly","message":"[permit:context:builder:api/game/637df1e6354309ec4cd7a2ef] took: 0.207 second(s)","timestamp":"2025-03-05T20:45:19.287Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:45:20.373Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:45:20.373Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:45:20.373Z"}
+{"took":0.092,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.092 second(s)","timestamp":"2025-03-05T20:45:20.465Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:45:20.465Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:45:20.465Z"}
+{"took":0.093,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.093 second(s)","timestamp":"2025-03-05T20:45:20.558Z"}
+{"took":0.093,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.093 second(s)","timestamp":"2025-03-05T20:45:20.558Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:45:21.499Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:45:21.499Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:45:21.500Z"}
+{"took":0.089,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.089 second(s)","timestamp":"2025-03-05T20:45:21.588Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:45:21.588Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:45:21.588Z"}
+{"took":0.094,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.094 second(s)","timestamp":"2025-03-05T20:45:21.682Z"}
+{"took":0.094,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.094 second(s)","timestamp":"2025-03-05T20:45:21.682Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:45:22.447Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:45:22.447Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:45:22.447Z"}
+{"took":0.086,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.086 second(s)","timestamp":"2025-03-05T20:45:22.533Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:45:22.533Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:45:22.533Z"}
+{"took":0.107,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.107 second(s)","timestamp":"2025-03-05T20:45:22.640Z"}
+{"took":0.107,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.107 second(s)","timestamp":"2025-03-05T20:45:22.640Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:45:23.179Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:45:23.179Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:45:23.179Z"}
+{"took":0.099,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.099 second(s)","timestamp":"2025-03-05T20:45:23.278Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:45:23.278Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:45:23.278Z"}
+{"took":0.098,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.098 second(s)","timestamp":"2025-03-05T20:45:23.376Z"}
+{"took":0.098,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.098 second(s)","timestamp":"2025-03-05T20:45:23.376Z"}
+{"level":"silly","message":"[server:settings/database:configure] started","timestamp":"2025-03-05T20:47:34.832Z"}
+{"url":"mongodb+srv://akkisaini492:9050555127@cluster0.1okcvoz.mongodb.net/test","database":"Result","level":"info","message":"[server:settings/database:configure] connecting to","timestamp":"2025-03-05T20:47:34.832Z"}
+{"level":"silly","message":"[server:settings/express/configure] started","timestamp":"2025-03-05T20:47:34.853Z"}
+{"took":0.001,"level":"silly","message":"[server:settings/express/configure] took: 0.001 second(s)","timestamp":"2025-03-05T20:47:34.854Z"}
+{"level":"silly","message":"[server:settings:routes:configure] started","timestamp":"2025-03-05T20:47:34.945Z"}
+{"took":0,"level":"silly","message":"[server:settings:routes:configure] took: 0 second(s)","timestamp":"2025-03-05T20:47:34.946Z"}
+{"level":"silly","message":"[server:app:boot] started","timestamp":"2025-03-05T20:47:34.946Z"}
+{"level":"info","message":"[server:app:boot] environment:  undefined","timestamp":"2025-03-05T20:47:34.946Z"}
+{"level":"info","message":"[server:app:boot] starting server ...","timestamp":"2025-03-05T20:47:34.946Z"}
+{"took":0.002,"level":"silly","message":"[server:app:boot] took: 0.002 second(s)","timestamp":"2025-03-05T20:47:34.948Z"}
+{"level":"info","message":"[server:settings/database:configure] DB Connected","timestamp":"2025-03-05T20:47:36.262Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:47:41.407Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:47:41.407Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:47:41.407Z"}
+{"took":0.097,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.097 second(s)","timestamp":"2025-03-05T20:47:41.503Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:47:41.503Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:47:41.503Z"}
+{"took":0.111,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.111 second(s)","timestamp":"2025-03-05T20:47:41.614Z"}
+{"took":0.111,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.111 second(s)","timestamp":"2025-03-05T20:47:41.614Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:47:43.455Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:47:43.455Z"}
+{"took":0.001,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0.001 second(s)","timestamp":"2025-03-05T20:47:43.456Z"}
+{"took":0.096,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.096 second(s)","timestamp":"2025-03-05T20:47:43.551Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/637df1e6354309ec4cd7a2ef] started","timestamp":"2025-03-05T20:47:43.551Z"}
+{"level":"silly","message":"[permit:context:builder:services/game:637df1e6354309ec4cd7a2ef] started","timestamp":"2025-03-05T20:47:43.551Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/set] started","timestamp":"2025-03-05T20:47:43.648Z"}
+{"took":0.003,"level":"silly","message":"[permit:context:builder:services/game/set] took: 0.003 second(s)","timestamp":"2025-03-05T20:47:43.651Z"}
+{"took":0.1,"level":"silly","message":"[permit:context:builder:services/game:637df1e6354309ec4cd7a2ef] took: 0.1 second(s)","timestamp":"2025-03-05T20:47:43.651Z"}
+{"took":0.197,"level":"silly","message":"[permit:context:builder:api/game/637df1e6354309ec4cd7a2ef] took: 0.197 second(s)","timestamp":"2025-03-05T20:47:43.748Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:47:44.942Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:47:44.942Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:47:44.942Z"}
+{"took":0.093,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.093 second(s)","timestamp":"2025-03-05T20:47:45.035Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:47:45.035Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:47:45.035Z"}
+{"took":0.105,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.105 second(s)","timestamp":"2025-03-05T20:47:45.140Z"}
+{"took":0.105,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.105 second(s)","timestamp":"2025-03-05T20:47:45.140Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:47:46.468Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:47:46.468Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:47:46.468Z"}
+{"took":0.1,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.1 second(s)","timestamp":"2025-03-05T20:47:46.568Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/637df1e6354309ec4cd7a2ef] started","timestamp":"2025-03-05T20:47:46.568Z"}
+{"level":"silly","message":"[permit:context:builder:services/game:637df1e6354309ec4cd7a2ef] started","timestamp":"2025-03-05T20:47:46.568Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/set] started","timestamp":"2025-03-05T20:47:46.673Z"}
+{"took":0.001,"level":"silly","message":"[permit:context:builder:services/game/set] took: 0.001 second(s)","timestamp":"2025-03-05T20:47:46.674Z"}
+{"took":0.106,"level":"silly","message":"[permit:context:builder:services/game:637df1e6354309ec4cd7a2ef] took: 0.106 second(s)","timestamp":"2025-03-05T20:47:46.674Z"}
+{"took":0.21,"level":"silly","message":"[permit:context:builder:api/game/637df1e6354309ec4cd7a2ef] took: 0.21 second(s)","timestamp":"2025-03-05T20:47:46.778Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:47:47.518Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:47:47.518Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:47:47.518Z"}
+{"took":0.093,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.093 second(s)","timestamp":"2025-03-05T20:47:47.611Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:47:47.611Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:47:47.611Z"}
+{"took":0.098,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.098 second(s)","timestamp":"2025-03-05T20:47:47.709Z"}
+{"took":0.098,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.098 second(s)","timestamp":"2025-03-05T20:47:47.709Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:47:48.739Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:47:48.739Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:47:48.739Z"}
+{"took":0.102,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.102 second(s)","timestamp":"2025-03-05T20:47:48.841Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/637df1e6354309ec4cd7a2ef] started","timestamp":"2025-03-05T20:47:48.841Z"}
+{"level":"silly","message":"[permit:context:builder:services/game:637df1e6354309ec4cd7a2ef] started","timestamp":"2025-03-05T20:47:48.841Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/set] started","timestamp":"2025-03-05T20:47:48.946Z"}
+{"took":0.001,"level":"silly","message":"[permit:context:builder:services/game/set] took: 0.001 second(s)","timestamp":"2025-03-05T20:47:48.947Z"}
+{"took":0.106,"level":"silly","message":"[permit:context:builder:services/game:637df1e6354309ec4cd7a2ef] took: 0.106 second(s)","timestamp":"2025-03-05T20:47:48.947Z"}
+{"took":0.205,"level":"silly","message":"[permit:context:builder:api/game/637df1e6354309ec4cd7a2ef] took: 0.205 second(s)","timestamp":"2025-03-05T20:47:49.046Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:47:50.569Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:47:50.569Z"}
+{"took":0.001,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0.001 second(s)","timestamp":"2025-03-05T20:47:50.570Z"}
+{"took":0.092,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.092 second(s)","timestamp":"2025-03-05T20:47:50.661Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:47:50.661Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:47:50.661Z"}
+{"took":0.095,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.095 second(s)","timestamp":"2025-03-05T20:47:50.756Z"}
+{"took":0.095,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.095 second(s)","timestamp":"2025-03-05T20:47:50.756Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:47:54.369Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:47:54.369Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:47:54.369Z"}
+{"took":0.097,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.097 second(s)","timestamp":"2025-03-05T20:47:54.466Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:47:54.466Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:47:54.466Z"}
+{"took":0.103,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.103 second(s)","timestamp":"2025-03-05T20:47:54.569Z"}
+{"took":0.103,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.103 second(s)","timestamp":"2025-03-05T20:47:54.569Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:47:55.989Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:47:55.989Z"}
+{"took":0.001,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0.001 second(s)","timestamp":"2025-03-05T20:47:55.990Z"}
+{"took":0.097,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.097 second(s)","timestamp":"2025-03-05T20:47:56.086Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/637df1e6354309ec4cd7a2ef] started","timestamp":"2025-03-05T20:47:56.086Z"}
+{"level":"silly","message":"[permit:context:builder:services/game:637df1e6354309ec4cd7a2ef] started","timestamp":"2025-03-05T20:47:56.086Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/set] started","timestamp":"2025-03-05T20:47:56.186Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:services/game/set] took: 0 second(s)","timestamp":"2025-03-05T20:47:56.186Z"}
+{"took":0.1,"level":"silly","message":"[permit:context:builder:services/game:637df1e6354309ec4cd7a2ef] took: 0.1 second(s)","timestamp":"2025-03-05T20:47:56.186Z"}
+{"took":0.201,"level":"silly","message":"[permit:context:builder:api/game/637df1e6354309ec4cd7a2ef] took: 0.201 second(s)","timestamp":"2025-03-05T20:47:56.287Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:48:01.819Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:48:01.819Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:48:01.820Z"}
+{"took":0.103,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.103 second(s)","timestamp":"2025-03-05T20:48:01.922Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/637df1e6354309ec4cd7a2ef] started","timestamp":"2025-03-05T20:48:01.922Z"}
+{"level":"silly","message":"[permit:context:builder:services/game:637df1e6354309ec4cd7a2ef] started","timestamp":"2025-03-05T20:48:01.922Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/set] started","timestamp":"2025-03-05T20:48:02.028Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:services/game/set] took: 0 second(s)","timestamp":"2025-03-05T20:48:02.028Z"}
+{"took":0.106,"level":"silly","message":"[permit:context:builder:services/game:637df1e6354309ec4cd7a2ef] took: 0.106 second(s)","timestamp":"2025-03-05T20:48:02.028Z"}
+{"took":0.206,"level":"silly","message":"[permit:context:builder:api/game/637df1e6354309ec4cd7a2ef] took: 0.206 second(s)","timestamp":"2025-03-05T20:48:02.129Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:48:03.390Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:48:03.390Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:48:03.391Z"}
+{"took":0.091,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.091 second(s)","timestamp":"2025-03-05T20:48:03.481Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:48:03.481Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:48:03.481Z"}
+{"took":0.099,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.099 second(s)","timestamp":"2025-03-05T20:48:03.580Z"}
+{"took":0.099,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.099 second(s)","timestamp":"2025-03-05T20:48:03.580Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] started","timestamp":"2025-03-05T20:48:22.692Z"}
+{"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] started","timestamp":"2025-03-05T20:48:22.692Z"}
+{"took":0,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2MzdkYWJjOWVmZDdkMGE3OWJiMjgwNTEiLCJpYXQiOjE3NDEyMDEyNjd9.88F1hdsnRqmVtxDz90vOV0iqxYFKXyBOrR-mMnRR4hU] took: 0 second(s)","timestamp":"2025-03-05T20:48:22.692Z"}
+{"took":0.094,"level":"silly","message":"[permit:context:builder:permit/auth/requiresToken] took: 0.094 second(s)","timestamp":"2025-03-05T20:48:22.786Z"}
+{"level":"silly","message":"[permit:context:builder:api/game/get] started","timestamp":"2025-03-05T20:48:22.786Z"}
+{"level":"silly","message":"[permit:context:builder:services/game/get] started","timestamp":"2025-03-05T20:48:22.786Z"}
+{"took":0.108,"level":"silly","message":"[permit:context:builder:services/game/get] took: 0.108 second(s)","timestamp":"2025-03-05T20:48:22.894Z"}
+{"took":0.108,"level":"silly","message":"[permit:context:builder:api/game/get] took: 0.108 second(s)","timestamp":"2025-03-05T20:48:22.894Z"}
+{"level":"silly","message":"[server:settings/database:configure] started","timestamp":"2025-06-27T17:38:03.405Z"}
+{"url":"mongodb+srv://akkisaini492:9050555127@cluster0.1okcvoz.mongodb.net/test","database":"Result","level":"info","message":"[server:settings/database:configure] connecting to","timestamp":"2025-06-27T17:38:03.405Z"}
+{"level":"silly","message":"[server:settings/express/configure] started","timestamp":"2025-06-27T17:38:03.429Z"}
+{"took":0,"level":"silly","message":"[server:settings/express/configure] took: 0 second(s)","timestamp":"2025-06-27T17:38:03.429Z"}
+{"level":"silly","message":"[server:settings:routes:configure] started","timestamp":"2025-06-27T17:38:03.524Z"}
+{"took":0.001,"level":"silly","message":"[server:settings:routes:configure] took: 0.001 second(s)","timestamp":"2025-06-27T17:38:03.525Z"}
+{"level":"silly","message":"[server:app:boot] started","timestamp":"2025-06-27T17:38:03.525Z"}
+{"level":"info","message":"[server:app:boot] environment:  undefined","timestamp":"2025-06-27T17:38:03.525Z"}
+{"level":"info","message":"[server:app:boot] starting server ...","timestamp":"2025-06-27T17:38:03.525Z"}
+{"took":0.002,"level":"silly","message":"[server:app:boot] took: 0.002 second(s)","timestamp":"2025-06-27T17:38:03.527Z"}
+{"level":"info","message":"[server:settings/database:configure] DB Connected","timestamp":"2025-06-27T17:38:05.309Z"}
+{"level":"silly","message":"[permit:context:builder:api/dashboard/get] started","timestamp":"2025-06-27T17:38:17.667Z"}
+{"level":"silly","message":"[permit:context:builder:services/dashboard/get] started","timestamp":"2025-06-27T17:38:17.667Z"}
+{"took":0.297,"level":"silly","message":"[permit:context:builder:services/dashboard/get] took: 0.297 second(s)","timestamp":"2025-06-27T17:38:17.965Z"}
+{"took":0.298,"level":"silly","message":"[permit:context:builder:api/dashboard/get] took: 0.298 second(s)","timestamp":"2025-06-27T17:38:17.965Z"}

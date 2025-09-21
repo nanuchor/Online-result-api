@@ -1,0 +1,46 @@
+{
+    "db": {
+        "url": "mongodb+srv://nanuchor001:nanuchor001@cluster0.wzcmo.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0",
+        "database": "Result"
+    },
+    "app": {
+        "url": "localhost",
+        "port": 2000
+    },
+    "webServer": {
+        "url": "localhost",
+        "port": 2000
+    },
+    "auth": {
+        "jwtKey": "supersecret"
+    },
+    "providers": {
+        "audio-store": {
+            "dir": "public/files/audio",
+            "root": "http://localhost:2000/files/audio"
+        },
+        "file-store": {
+            "dir": "public/files/images",
+            "root": "http://localhost:2000/files/images"
+        }
+    },
+    "logger": {
+        "logStart": false,
+        "file": {
+            "filename": "logs/logs.json",
+            "level": "silly",
+            "handleExceptions": true,
+            "json": true,
+            "maxsize": 512000,
+            "maxFiles": 5,
+            "colorize": false
+        },
+        "console": {
+            "level": "debug",
+            "handleExceptions": true,
+            "json": false,
+            "colorize": true
+        },
+        "http": {}
+    }
+}
