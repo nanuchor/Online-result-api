@@ -17,6 +17,10 @@ var multerUpload = multer({ dest: 'public/files' });
 const configure = (app, logger) => {
     const log = logger.start('settings:routes:configure')
 
+    app.get("/api/health", (req, res) => {
+        res.status(200).send("OK");
+    });
+
     app.get('/specs', function (req, res) {
         fs.readFile('./public/specs.html', function (err, data) {
             if (err) {
@@ -58,19 +62,19 @@ const configure = (app, logger) => {
 
 
     // -------------- no result -------------------------------
-    app.post('/api/game', auth.context.builder,auth.context.requiresToken, api.game.create);
-    app.get('/api/game', auth.context.builder,auth.context.requiresToken, api.game.get);
-    app.get('/api/game/:id', auth.context.builder,auth.context.requiresToken, api.game.getById);
+    app.post('/api/game', auth.context.builder, auth.context.requiresToken, api.game.create);
+    app.get('/api/game', auth.context.builder, auth.context.requiresToken, api.game.get);
+    app.get('/api/game/:id', auth.context.builder, auth.context.requiresToken, api.game.getById);
     app.put('/api/game/:id', auth.context.requiresToken, api.game.update);
     app.delete('/api/game/delete/:id', auth.context.requiresToken, api.game.delete);
 
-    
-    app.post('/api/records', auth.context.builder,auth.context.requiresToken, api.records.create);
+
+    app.post('/api/records', auth.context.builder, auth.context.requiresToken, api.records.create);
     app.get('/api/records', auth.context.builder, api.records.get);
     app.get('/api/records/:id', auth.context.builder, api.records.getByGameId);
     app.put('/api/record/:id', auth.context.requiresToken, api.records.update);
     app.delete('/api/record/delete/:id', auth.context.requiresToken, api.records.delete);
-    
+
 
     log.end()
 }
