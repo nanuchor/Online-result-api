@@ -83,7 +83,7 @@ const sendOtp = async (model, user, context) => {
   const text = "The verification code for Live Result is:";
 
   // call sendMail method
-  await sendMail(model.email, transporter, subject, text, otp);
+  // await sendMail(model.email, transporter, subject, text, otp);
 
   // generate expiryTime
   const date = new Date();
