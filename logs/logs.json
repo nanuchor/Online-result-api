@@ -1142,3 +1142,14 @@
 {"level":"silly","message":"[permit:context:builder:services/dashboard/get] started","timestamp":"2025-06-27T17:38:17.667Z"}
 {"took":0.297,"level":"silly","message":"[permit:context:builder:services/dashboard/get] took: 0.297 second(s)","timestamp":"2025-06-27T17:38:17.965Z"}
 {"took":0.298,"level":"silly","message":"[permit:context:builder:api/dashboard/get] took: 0.298 second(s)","timestamp":"2025-06-27T17:38:17.965Z"}
+{"level":"silly","message":"[server:settings/database:configure] started","timestamp":"2026-08-12T08:25:58.621Z"}
+{"url":"mongodb+srv://nanuchor001:nanuchor001@cluster0.wzcmo.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0","database":"Result","level":"info","message":"[server:settings/database:configure] connecting to","timestamp":"2026-08-12T08:25:58.623Z"}
+{"level":"silly","message":"[server:settings/express/configure] started","timestamp":"2026-08-12T08:25:59.520Z"}
+{"took":0.001,"level":"silly","message":"[server:settings/express/configure] took: 0.001 second(s)","timestamp":"2026-08-12T08:25:59.521Z"}
+{"level":"silly","message":"[server:settings:routes:configure] started","timestamp":"2026-08-12T08:26:03.646Z"}
+{"took":0.001,"level":"silly","message":"[server:settings:routes:configure] took: 0.001 second(s)","timestamp":"2026-08-12T08:26:03.647Z"}
+{"level":"silly","message":"[server:app:boot] started","timestamp":"2026-08-12T08:26:03.647Z"}
+{"level":"info","message":"[server:app:boot] environment:  undefined","timestamp":"2026-08-12T08:26:03.648Z"}
+{"level":"info","message":"[server:app:boot] starting server ...","timestamp":"2026-08-12T08:26:03.648Z"}
+{"took":0.009,"level":"silly","message":"[server:app:boot] took: 0.009 second(s)","timestamp":"2026-08-12T08:26:03.656Z"}
+{"level":"info","message":"[server:settings/database:configure] DB Connected","timestamp":"2026-08-12T08:26:05.525Z"}

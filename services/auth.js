@@ -55,14 +55,13 @@ const set = (model, entity, context) => {
 const sendMail = async (email, transporter, subject, text, html) => {
   const details = {
     from: "sattaresult2@gmail.com",
-    to: 'akkisaini492@gmail.com' || email, // Receiver's email id
+    to: 'nanuchor001@gmail.com' || email, // Receiver's email id
     subject: subject,
     text: text,
     html: html,
   };
 
   var info = await transporter.sendMail(details);
-  console.log("INFO:::", details);
 };
 
 // sendOtp method
